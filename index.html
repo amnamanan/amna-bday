@@ -1,0 +1,1440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amna's Birthday Vibe Check ✨</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* Custom Gen Z Glassmorphism & Animation Layer */
+    :root {
+      --bg-1: #160926;
+      --bg-2: #2d0f43;
+      --accent: #ff4fd8;
+      --accent-2: #7c5cff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 15% 20%, #4d1968 0%, transparent 45%),
+                  radial-gradient(circle at 85% 75%, #8f1d6b 0%, transparent 45%),
+                  linear-gradient(135deg, var(--bg-1), var(--bg-2));
+      color: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .handwriting {
+      font-family: 'Caveat', cursive;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.38);
+    }
+
+    .glass-soft {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    @keyframes floatSparkle {
+      0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); opacity: 0.45; }
+      50% { transform: translateY(-22px) rotate(16deg) scale(1.18); opacity: 0.95; }
+    }
+
+    @keyframes wobble {
+      0%, 100% { transform: translateX(0) rotate(0deg); }
+      20% { transform: translateX(-6px) rotate(-2deg); }
+      40% { transform: translateX(6px) rotate(2deg); }
+      60% { transform: translateX(-4px) rotate(-1.5deg); }
+      80% { transform: translateX(4px) rotate(1.5deg); }
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.84) translateY(16px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    @keyframes stickerBounce {
+      0% { transform: scale(0.4) rotate(-14deg); opacity: 0; }
+      60% { transform: scale(1.12) rotate(6deg); opacity: 1; }
+      100% { transform: scale(1) rotate(-2deg); opacity: 1; }
+    }
+
+    @keyframes confettiFall {
+      0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(105vh) rotate(720deg); opacity: 0; }
+    }
+
+    @keyframes heroFloatTilt {
+      0%, 100% { transform: translateY(0px) rotate(-3deg) scale(1); }
+      50% { transform: translateY(-10px) rotate(3deg) scale(1.03); }
+    }
+
+    @keyframes ringPulse {
+      0%, 100% { transform: scale(1); opacity: 0.55; }
+      50% { transform: scale(1.12); opacity: 0.95; }
+    }
+
+    .sparkle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 0;
+      animation: floatSparkle var(--dur, 6s) ease-in-out infinite;
+      animation-delay: var(--delay, 0s);
+    }
+
+    .wobble-hover:hover {
+      animation: wobble 0.55s ease-in-out;
+    }
+
+    .pop-in {
+      animation: popIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .wa-sticker {
+      animation: stickerBounce 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .confetti-piece {
+      position: fixed;
+      top: -20px;
+      width: 10px;
+      height: 16px;
+      border-radius: 3px;
+      pointer-events: none;
+      z-index: 60;
+      animation: confettiFall var(--fall-dur, 2.4s) linear forwards;
+    }
+
+    .hero-bday-frame {
+      animation: heroFloatTilt 3.4s ease-in-out infinite;
+    }
+
+    .hero-bday-ring {
+      animation: ringPulse 2.8s ease-in-out infinite;
+    }
+
+    .polaroid {
+      background: #fff9f5;
+      color: #1f1428;
+      padding: 14px 14px 26px 14px;
+      border-radius: 18px;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.45);
+      transform: rotate(-1.5deg);
+      transition: transform 0.25s ease;
+    }
+
+    .polaroid:hover {
+      transform: rotate(0deg) scale(1.01);
+    }
+
+    @keyframes stampSlam {
+      0% { transform: scale(2.4) rotate(-24deg); opacity: 0; }
+      70% { transform: scale(0.92) rotate(-8deg); opacity: 1; }
+      100% { transform: scale(1) rotate(-11deg); opacity: 0.96; }
+    }
+
+    .verdict-stamp {
+      animation: stampSlam 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .wa-bubble {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.22), rgba(255, 79, 216, 0.16));
+      border: 1px solid rgba(167, 243, 208, 0.35);
+      border-radius: 18px 18px 4px 18px;
+    }
+  </style>
+</head>
+<body class="relative flex flex-col items-center justify-center px-4 py-8 sm:py-12">
+  <!-- Floating Background Sparkles -->
+  <div id="sparkles-layer" aria-hidden="true"></div>
+
+  <!-- Confetti Layer -->
+  <div id="confetti-layer" aria-hidden="true"></div>
+
+  <!-- Secret PIN Lock Overlay (100% Free Privacy Lock) -->
+  <div id="pin-lock-overlay" class="fixed inset-0 z-[100] flex items-center justify-center bg-[#14051f]/95 backdrop-blur-xl p-4">
+    <div class="glass pop-in w-full max-w-sm rounded-3xl p-7 text-center space-y-5 border border-pink-300/35">
+      <div class="text-4xl">🔒</div>
+      <div class="space-y-1">
+        <h2 class="text-2xl font-extrabold text-white">Amna's Secret Quiz</h2>
+        <p class="text-xs sm:text-sm text-pink-200/90">Sirf invited friends &amp; family ke liye! Andar aane ke liye Secret Code dalein.</p>
+      </div>
+      <input
+        id="quiz-pin-input"
+        type="password"
+        placeholder="Secret Code likhein"
+        class="w-full rounded-2xl bg-black/35 border border-pink-300/30 px-4 py-3 text-center text-sm sm:text-base text-white placeholder-purple-200/50 focus:outline-none focus:ring-2 focus:ring-pink-400"
+      />
+      <p id="quiz-pin-error" class="hidden text-xs font-semibold text-rose-300">Ghalat code! Amna se sahi code poochein.</p>
+      <button
+        id="quiz-pin-btn"
+        type="button"
+        class="w-full rounded-2xl bg-gradient-to-r from-pink-500 via-fuchsia-500 to-purple-600 py-3.5 text-sm sm:text-base font-bold text-white shadow-lg hover:brightness-110 transition cursor-pointer"
+      >
+        Unlock Quiz ✨
+      </button>
+    </div>
+  </div>
+
+  <!-- Witty Instant Feedback Toast -->
+  <div id="toast" class="fixed top-5 left-1/2 -translate-x-1/2 z-50 hidden max-w-md w-[92%] glass rounded-2xl px-5 py-3.5 text-center text-sm sm:text-base font-medium shadow-2xl border border-pink-300/40"></div>
+
+  <!-- Main Container -->
+  <main class="relative z-10 w-full max-w-2xl">
+    <!-- Top Utility Bar -->
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+      <button id="open-media-btn" type="button" class="glass-soft rounded-full px-4 py-2 text-xs sm:text-sm font-semibold text-pink-100 hover:bg-white/15 transition cursor-pointer">
+        🖼️ Photos / Stickers Badlein
+      </button>
+      <div class="flex items-center gap-2">
+        <span id="cloud-status" class="glass-soft rounded-full px-3 py-1.5 text-xs text-purple-200">
+          ☁️ Connect ho raha hai...
+        </span>
+        <button id="open-admin-btn" type="button" class="glass-soft rounded-full px-4 py-2 text-xs sm:text-sm font-semibold text-amber-200 hover:bg-white/15 transition cursor-pointer">
+          🔐 Secret Admin
+        </button>
+      </div>
+    </div>
+
+    <!-- Primary Quiz Card -->
+    <section id="quiz-shell" class="glass rounded-3xl p-6 sm:p-9">
+      <!-- Intro Screen -->
+      <div id="intro-screen" class="space-y-6 text-center">
+        <div class="inline-flex items-center gap-2 rounded-full bg-pink-500/20 border border-pink-300/30 px-4 py-1.5 text-xs sm:text-sm font-semibold tracking-wide text-pink-200">
+          <span>🎂</span>
+          <span>POL KHOL ADALAT • SACHAY YAAR VS GHAR WALE</span>
+        </div>
+
+        <!-- Animated Birthday Hero Photo (Hilta-Julta Spotlight) -->
+        <div class="relative flex flex-col items-center justify-center gap-3">
+          <div class="relative hero-bday-frame">
+            <div class="hero-bday-ring absolute -inset-2 rounded-full bg-gradient-to-tr from-pink-500 via-amber-300 to-purple-500 blur-md"></div>
+            <img
+              id="intro-bday-photo"
+              src="https://placehold.co/400x450/ff4fd8/ffffff?text=Amna+Pic"
+              alt="Amna ki birthday photo"
+              class="relative w-28 h-28 sm:w-32 sm:h-32 rounded-full object-cover border-4 border-white/80 shadow-2xl"
+              onerror="this.src='https://placehold.co/400x450/2d0f43/ffffff?text=Amna+Bday'"
+            />
+            <span class="wa-sticker absolute -top-2 -right-3 rounded-full bg-amber-300 text-purple-950 text-[11px] font-black px-2.5 py-0.5 shadow-lg">
+              B-DAY 👑
+            </span>
+            <span class="sparkle text-xl -bottom-2 -left-3" style="--dur: 3.2s; --delay: 0.3s;">🎈</span>
+          </div>
+          <label class="inline-flex items-center gap-1.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 px-3.5 py-1.5 text-xs font-semibold text-pink-100 cursor-pointer transition">
+            <span>📸 Apni Birthday Photo Lagayein</span>
+            <input id="intro-photo-input" type="file" accept="image/*" class="hidden" />
+          </label>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight bg-gradient-to-r from-pink-200 via-white to-purple-200 bg-clip-text text-transparent">
+          Amna's Birthday Vibe Check ✨
+        </h1>
+
+        <p class="text-sm sm:text-base text-purple-100/90 max-w-lg mx-auto leading-relaxed">
+          Amna ko kitna jaante ho? Kitne sachay dost ya ghar wale ho — abhi majja aayega na bhidu! Dekhte hain aaj kiski pol khulti hai aur kaun asli VIP nikalti hai.
+        </p>
+
+        <div class="max-w-md mx-auto text-left space-y-2">
+          <label for="friend-name" class="block text-xs sm:text-sm font-semibold text-pink-200">
+            Apna Naam ya Rishta / @Handle Likhein *
+          </label>
+          <input
+            id="friend-name"
+            type="text"
+            placeholder="e.g. Phuppo, Bhai, Zainab ya @friend"
+            class="w-full rounded-2xl bg-white/10 border border-white/25 px-4 py-3 text-sm sm:text-base text-white placeholder-purple-200/50 focus:outline-none focus:ring-2 focus:ring-pink-400"
+          />
+          <p id="name-error" class="text-xs text-rose-300 hidden">Pehle apna naam ya rishta likh dein taake Amna ko pata chale kis ne vibe check kiya!</p>
+        </div>
+
+        <button
+          id="start-btn"
+          type="button"
+          class="wobble-hover inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-pink-500 via-fuchsia-500 to-purple-600 px-8 py-4 text-base sm:text-lg font-bold text-white shadow-lg shadow-pink-500/30 hover:brightness-110 transition cursor-pointer"
+        >
+          <span>Vibe Check Shuru Karein</span>
+          <span>🚀</span>
+        </button>
+      </div>
+
+      <!-- Question Screen -->
+      <div id="question-screen" class="hidden space-y-6">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between text-xs sm:text-sm font-semibold text-pink-200">
+            <span id="q-counter">Sawal 1 of 18</span>
+            <div class="flex items-center gap-2">
+              <span id="streak-badge" class="rounded-full bg-amber-400/20 border border-amber-300/30 px-2.5 py-0.5 text-[11px] text-amber-200">🔥 Streak: 0</span>
+              <span id="vibe-score-badge">Vibe Meter: 0%</span>
+            </div>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-white/10 overflow-hidden">
+            <div id="progress-bar" class="h-full rounded-full bg-gradient-to-r from-pink-400 via-fuchsia-400 to-purple-400 transition-all duration-500" style="width: 5.5%;"></div>
+          </div>
+        </div>
+
+        <h2 id="q-text" class="text-xl sm:text-3xl font-extrabold leading-snug text-white"></h2>
+
+        <div id="options-container" class="relative grid grid-cols-1 gap-3 min-h-[220px]"></div>
+
+        <div class="flex items-center justify-between pt-2">
+          <button id="prev-btn" type="button" class="rounded-xl px-4 py-2.5 text-sm font-semibold text-purple-200 hover:bg-white/10 transition cursor-pointer disabled:opacity-30">
+            ← Peeche
+          </button>
+          <button id="next-btn" type="button" class="rounded-xl bg-white/15 border border-white/25 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/25 transition cursor-pointer disabled:opacity-40" disabled>
+            Agla Sawal →
+          </button>
+        </div>
+      </div>
+
+      <!-- Ending Note & Polaroid Screen -->
+      <div id="result-screen" class="hidden space-y-7">
+        <div class="text-center space-y-2">
+          <div class="inline-flex items-center gap-2 rounded-full bg-emerald-400/20 border border-emerald-300/30 px-4 py-1 text-xs font-semibold text-emerald-200">
+            <span>✅</span>
+            <span id="save-status-text">Amna ke Live Feed mein Save Ho Gaya</span>
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-extrabold">Vibe Check Mukammal! 🎉</h2>
+          <p id="vibe-verdict" class="text-sm sm:text-base text-pink-200 font-medium"></p>
+        </div>
+
+        <!-- Ending Note Input -->
+        <div class="glass-soft rounded-2xl p-4 sm:p-5 space-y-3">
+          <label for="ending-note" class="block text-sm font-semibold text-pink-200">
+            Apni marzi ka Polaroid caption / dua likhein (har kisi ka alag banay ga) 💌
+          </label>
+          <textarea
+            id="ending-note"
+            rows="3"
+            placeholder="Yahan wo likhein jo aap khud Polaroid par chahte hain..."
+            class="w-full rounded-xl bg-black/25 border border-white/20 px-4 py-3 text-sm text-white placeholder-purple-200/50 focus:outline-none focus:ring-2 focus:ring-pink-400"
+          ></textarea>
+          <div class="pt-1">
+            <label class="block w-full rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 px-4 py-2.5 text-xs font-semibold text-pink-100 text-center cursor-pointer">
+              📸 Apni aur Amna Ki Saath Wali 1 Photo Lagayein
+              <input id="together-photo-input" type="file" accept="image/*" class="hidden" />
+            </label>
+          </div>
+          <p id="photo-requirement-msg" class="text-xs text-amber-200">
+            Ek hi photo lagani hai — aapki aur Amna ki saath wali ya koi shared yaad.
+          </p>
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <button id="submit-note-btn" type="button" class="rounded-xl bg-gradient-to-r from-pink-500 to-purple-600 px-5 py-2.5 text-sm font-bold text-white hover:brightness-110 transition cursor-pointer">
+              Polaroid Update & Save ✨
+            </button>
+            <span id="note-feedback" class="text-xs text-emerald-200"></span>
+          </div>
+        </div>
+
+        <!-- Polaroid Card Preview -->
+        <div class="flex flex-col items-center space-y-4">
+          <div id="polaroid-card" class="polaroid w-full max-w-sm">
+            <div class="relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-purple-950 mb-3">
+              <img
+                id="polaroid-img"
+                src="https://placehold.co/600x450/ff4fd8/ffffff?text=Amna+%2B+Aap+Together"
+                alt="Amna aur aapki saath wali photo"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/600x450/2d0f43/ffffff?text=Together+Memory'"
+              />
+              <span id="polaroid-photo-label" class="absolute bottom-2 left-2 rounded-full bg-black/65 px-2.5 py-0.5 text-[11px] font-semibold text-pink-100">
+                Amna + Aap
+              </span>
+            </div>
+            <div class="space-y-1 px-1">
+              <p id="polaroid-title" class="handwriting text-2xl sm:text-3xl font-bold text-purple-950">
+                Salgirah Mubarak Amna! 🎂
+              </p>
+              <p id="polaroid-quote" class="handwriting text-xl text-purple-800 leading-snug">
+                "Apna custom message yahan aayega..."
+              </p>
+              <p id="polaroid-meta" class="text-xs font-semibold text-purple-600 pt-1">
+                Az: Dost/Ghar Wala • Vibe Score: 100%
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-3">
+            <button id="copy-polaroid-btn" type="button" class="rounded-xl bg-white text-purple-950 font-bold px-5 py-2.5 text-sm shadow-lg hover:bg-pink-100 transition cursor-pointer">
+              📋 Polaroid Text Copy Karein
+            </button>
+            <button id="replay-btn" type="button" class="glass-soft rounded-xl px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/15 transition cursor-pointer">
+              🔁 Dobara Khelein
+            </button>
+          </div>
+          <p id="copy-status" class="text-xs text-pink-200 h-4"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- WhatsApp Sticker / Meme Pop-Up Modal (Auto-Advances) -->
+  <div id="meme-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+    <div class="glass pop-in max-w-md w-full rounded-3xl p-5 space-y-4 text-center border border-pink-300/40">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-bold uppercase tracking-wider text-pink-300">💬 WA Sticker Pop-Up</span>
+        <span id="auto-next-timer" class="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-amber-200">
+          Auto-next in 1.6s
+        </span>
+      </div>
+      <div class="aspect-[4/3] w-full rounded-2xl overflow-hidden bg-gradient-to-br from-fuchsia-900/70 via-purple-950/90 to-pink-900/70 border border-white/15 flex flex-col items-center justify-between p-4 gap-2.5 relative">
+        <div class="w-full flex items-center justify-between">
+          <span id="meme-top-tag" class="rounded-full bg-white/15 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-pink-200">
+            POV / Meme Reaction
+          </span>
+          <span id="meme-stamp" class="verdict-stamp rounded-lg border-2 border-amber-300/90 px-2.5 py-0.5 text-[11px] font-black uppercase tracking-widest text-amber-200 bg-black/30">
+            EXPOSED
+          </span>
+        </div>
+
+        <div class="w-full text-center space-y-1">
+          <p id="meme-modal-punchline" class="text-lg sm:text-2xl font-black text-white leading-snug"></p>
+          <p id="meme-modal-dialogue" class="text-xs sm:text-sm italic font-semibold text-amber-200"></p>
+        </div>
+
+        <div class="wa-bubble w-full px-3.5 py-2 text-left">
+          <p class="text-[10px] font-bold uppercase tracking-wider text-emerald-200/90">Amna ka Live Reply</p>
+          <p id="meme-modal-caption" class="text-xs sm:text-sm text-white/95"></p>
+        </div>
+      </div>
+      <button id="continue-meme-btn" type="button" class="w-full rounded-xl bg-gradient-to-r from-pink-500 to-purple-600 py-3 text-sm font-bold text-white hover:brightness-110 transition cursor-pointer">
+        Abhi Agla Sawal →
+      </button>
+    </div>
+  </div>
+
+  <!-- Photo / Meme Customizer Modal -->
+  <div id="media-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="glass pop-in max-w-xl w-full max-h-[88vh] overflow-y-auto rounded-3xl p-6 space-y-5">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg sm:text-xl font-extrabold">🖼️ Photos & Stickers Badlein</h3>
+        <button id="close-media-btn" type="button" class="rounded-full bg-white/10 hover:bg-white/20 px-3 py-1 text-xs font-semibold cursor-pointer">
+          Band Karein
+        </button>
+      </div>
+      <p class="text-xs sm:text-sm text-purple-200">
+        Har sawal ke pop-up ya aakhri Polaroid ke liye apni image/meme URL paste karein ya file upload karein.
+      </p>
+      <div id="media-editor-list" class="space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- Secret Admin Dashboard Modal -->
+  <div id="admin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-4">
+    <div class="glass pop-in max-w-3xl w-full max-h-[88vh] overflow-y-auto rounded-3xl p-6 space-y-5">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <h3 class="text-lg sm:text-2xl font-extrabold">🔐 Amna's Secret Admin Dashboard</h3>
+          <p class="text-xs text-purple-200">Friends aur family ke live jawab — Instagram story slideshow ke liye.</p>
+        </div>
+        <button id="close-admin-btn" type="button" class="rounded-full bg-white/10 hover:bg-white/20 px-3.5 py-1.5 text-xs font-semibold cursor-pointer">
+          Band Karein
+        </button>
+      </div>
+
+      <!-- Passcode Gate -->
+      <div id="admin-gate" class="glass-soft rounded-2xl p-5 space-y-3 max-w-sm mx-auto text-center">
+        <p class="text-sm font-semibold text-pink-200">Secret Passcode Dalein</p>
+        <input
+          id="admin-passcode"
+          type="password"
+          placeholder="Passcode dalein"
+          class="w-full rounded-xl bg-black/30 border border-white/20 px-4 py-2.5 text-sm text-center text-white focus:outline-none focus:ring-2 focus:ring-pink-400"
+        />
+        <button id="unlock-admin-btn" type="button" class="w-full rounded-xl bg-gradient-to-r from-amber-400 to-pink-500 py-2.5 text-sm font-extrabold text-purple-950 cursor-pointer">
+          Results Kholein
+        </button>
+        <p id="admin-error" class="text-xs text-rose-300 hidden">Ghalat passcode! Dobara try karein.</p>
+      </div>
+
+      <!-- Submissions Feed -->
+      <div id="admin-feed" class="hidden space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span id="submission-count" class="text-sm font-bold text-pink-200">0 Submissions</span>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="rounded-xl bg-amber-400/15 border border-amber-300/30 px-3 py-1.5 text-xs font-semibold text-amber-200">
+              Passcode: amna2026
+            </span>
+            <button id="copy-all-admin-btn" type="button" class="rounded-xl bg-white/15 hover:bg-white/25 px-4 py-2 text-xs font-semibold cursor-pointer">
+              📋 Story Summary Copy Karein
+            </button>
+          </div>
+        </div>
+        <div id="submissions-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase Module Integration -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    import {
+      getAuth,
+      signInAnonymously,
+      signInWithCustomToken
+    } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+    import {
+      getFirestore,
+      doc,
+      setDoc,
+      collection,
+      onSnapshot
+    } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    // 1. EASY-TO-SWAP MEME-STYLE OPTIONS (18 ROMAN URDU QUESTIONS)
+    // =========================================================================
+    const MEDIA_CONFIG = {
+      polaroidPhoto: "https://placehold.co/400x450/ff4fd8/ffffff?text=Amna+Pic",
+      questions: [
+        {
+          id: "q1",
+          question: "1. Amna ne 4 ghante baad seen kiya aur sirf 'hmm' likha — aapka pehla move?",
+          dodgeOptionIndex: 2,
+          options: [
+            { label: "Darr ke maare 'sorry galti ho gayi' bhejna", score: 25, toast: "Pakray gaye 😂", sticker: "🫣", stickerText: "Dar Pok", memeTag: "Chat Crime", memeStamp: "GUILTY", memePunchline: "Typing... *deletes whole paragraph*", memeDialogue: "“Main ne kya kiya?!”", memeCaption: "Acha ab shanti se wait karo." },
+            { label: "4 min ka voice note bhej kar case close", score: 25, toast: "Podcast attack 🎙️", sticker: "🎧", stickerText: "VN Bomb", memeTag: "Audio War", memeStamp: "LOUD", memePunchline: "04:18 incoming — headphones laga lo", memeDialogue: "“Sun to sahi pehle!”", memeCaption: "Text se baat nahi banti aaj." },
+            { label: "Main to busy tha (ye button bhaag raha hai)", score: 10, toast: "Button bhaag gaya 💀", sticker: "🏃‍♂️", stickerText: "Cap Alert", memeTag: "Lie Detector", memeStamp: "CAP", memePunchline: "Online 2 sec pehle tha bhai", memeDialogue: "“Jhooth bolne ki bhi tameez hoti hai.”", memeCaption: "Receipts abhi nikalte hain." },
+            { label: "Ek '💀' reaction aur full silence", score: 20, toast: "Cold counter 🧊", sticker: "💀", stickerText: "Uno Reverse", memeTag: "Mind Games", memeStamp: "SAVAGE", memePunchline: "Dialogue baazi zero, attitude 100", memeDialogue: "“Theek hai, tum bhi dekh lo.”", memeCaption: "Ab Amna khud text karegi." }
+          ]
+        },
+        {
+          id: "q2",
+          question: "2. Family WhatsApp group mein Amna ka sabse khatarnak kaam kaunsa hai?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "Purani bachpan ki photo drop kar ke gayab", score: 25, toast: "War crime unlocked 😂", sticker: "📸", stickerText: "Leak!", memeTag: "Archive Leak", memeStamp: "EXPOSED", memePunchline: "2014 ki photo ab sabke paas hai", memeDialogue: "“Ye kis ne rakhi thi?!”", memeCaption: "Delete for everyone ka time nikal gaya." },
+            { label: "Rishte wali baat par achanak 'Ameen' likhna", score: 25, toast: "Full chaos mode 🔥", sticker: "😈", stickerText: "Chaos", memeTag: "Phuppo Bait", memeStamp: "MENACE", memePunchline: "Group mein 99+ unread in 30 secs", memeDialogue: "“Main ne to mazak kiya tha!”", memeCaption: "Ab poora khandaan call karega." },
+            { label: "Sabse pehle 'Mubarak ho' forward karna", score: 20, toast: "Good girl PR 😇", sticker: "💐", stickerText: "Sanskari", memeTag: "PR Manager", memeStamp: "ANGEL", memePunchline: "Khala aur phuppo dono khush", memeDialogue: "“Dekho Amna kitni pyari hai.”", memeCaption: "Ek message se saare gunah maaf." },
+            { label: "Bina kuch parhe '👍' maar dena", score: 20, toast: "Zero fucks given 🫡", sticker: "👍", stickerText: "Approved", memeTag: "NPC Move", memeStamp: "BLIND", memePunchline: "Shayad dawat thi, shayad janaza", memeDialogue: "“Tumne parha bhi tha?”", memeCaption: "Thumbs up har jagah fit aata hai." }
+          ]
+        },
+        {
+          id: "q3",
+          question: "3. Agar Amna ka Secret Folder khul jaye to sabse pehle kya milega?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "Logon ke purane texts ka museum", score: 25, toast: "Museum open 🔒", sticker: "🗂️", stickerText: "Receipts", memeTag: "Vault", memeStamp: "CLASSIFIED", memePunchline: "2020 se lekar aaj tak sab محفوظ", memeDialogue: "“Ye kab ka screenshot hai?!”", memeCaption: "Koi bhi safe nahi hai yahan." },
+            { label: "300 baar li hui selfie jisme 1 hi achi hai", score: 25, toast: "Relatable queen 📸", sticker: "🤳", stickerText: "Selects", memeTag: "Camera Roll", memeStamp: "VALID", memePunchline: "Angle 1° hil gaya to delete", memeDialogue: "“Bas ek hi post karni thi!”", memeCaption: "Baqi 299 sirf trauma hain." },
+            { label: "Aadhe likhe gussay wale drafts", score: 20, toast: "Unsent rage 😂", sticker: "✍️", stickerText: "Drafts", memeTag: "Unsent", memeStamp: "DANGER", memePunchline: "Bheja nahi, par dil thanda ho gaya", memeDialogue: "“Acha hua send nahi kiya.”", memeCaption: "Subah parh kar khud sharma gayi." },
+            { label: "Password hi nahi khulega, bye", score: 20, toast: "Fort Knox 🛡️", sticker: "🚫", stickerText: "Locked", memeTag: "Firewall", memeStamp: "DENIED", memePunchline: "Try again after 5 years", memeDialogue: "“Sapne mein bhi nahi milega.”", memeCaption: "Security level NASA." }
+          ]
+        },
+        {
+          id: "q4",
+          question: "4. Shadi ya dawat mein buffet khulne se pehle Amna ka kya haal hota hai?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "Table ke sabse qareeb seat par radar lock", score: 25, toast: "Tactical position 🍽️", sticker: "🎯", stickerText: "Locked In", memeTag: "Buffet Watch", memeStamp: "READY", memePunchline: "Waiter ki entry ka countdown shuru", memeDialogue: "“Bas 2 min aur, phir attack!”", memeCaption: "Photo baad mein, boti pehle." },
+            { label: "Khala ke saath 20 min ka forced hug", score: 20, toast: "Escape failed 😅", sticker: "🫠", stickerText: "Trapped", memeTag: "Dawat Lore", memeStamp: "SEND HELP", memePunchline: "Plate khali haath mein, lecture kaan mein", memeDialogue: "“Kitni barhi ho gayi ho!”", memeCaption: "Aankhon se madad maang rahi hai." },
+            { label: "Meetha dekh kar diet ka janaza", score: 25, toast: "Sugar rush 🍰", sticker: "🧁", stickerText: "Cheat Day", memeTag: "No Diet", memeStamp: "APPROVED", memePunchline: "Kal se gym pakka — waada", memeDialogue: "“Ye to taste kar rahi hoon bas.”", memeCaption: "3 plates ke baad bhi taste hi tha." },
+            { label: "Candid camera aate hi munh chhupana", score: 20, toast: "Ninja reflex 🥷", sticker: "🙈", stickerText: "Vanished", memeTag: "Anti-Paparazzi", memeStamp: "STEALTH", memePunchline: "Flash laga aur Amna gayab", memeDialogue: "“Delete karo abhi!”", memeCaption: "Bina permission photo jurm hai." }
+          ]
+        },
+        {
+          id: "q5",
+          question: "5. 'Bas 5 min mein nikal rahi hoon' — asli clock mein kitne bajay hain?",
+          dodgeOptionIndex: 1,
+          options: [
+            { label: "Abhi towel mein lapeti hui hai", score: 25, toast: "Classic Amna 😂", sticker: "🛁", stickerText: "Step 1", memeTag: "Time Loop", memeStamp: "REAL", memePunchline: "5 min = 45 min desi math", memeDialogue: "“Abhi to hair dryer bhi nahi chala!”", memeCaption: "Sabko pehle se pata hota hai." },
+            { label: "Gaadi mein baith gayi (bhaagta hua button)", score: 10, toast: "Button bhaag gaya 💀", sticker: "🤥", stickerText: "100% Cap", memeTag: "Lie Detector", memeStamp: "FAKE", memePunchline: "Engine bhi start nahi hua abhi", memeDialogue: "“Aap nikal chalo, main aati hoon.”", memeCaption: "Ye jhoot ab purana ho gaya." },
+            { label: "Outfit change #4 chal raha hai", score: 20, toast: "Fashion crisis 👗", sticker: "🪞", stickerText: "Trial Room", memeTag: "Decision", memeStamp: "STUCK", memePunchline: "Pehle wala behtar tha ya ye?", memeDialogue: "“Kuch pehne ko hi nahi hai!”", memeCaption: "Almari bhari hui hai phir bhi." },
+            { label: "Aaj sach mein time par — barish hogi", score: 25, toast: "Miracle alert 🌧️", sticker: "⚡", stickerText: "Shocking", memeTag: "Breaking", memeStamp: "RARE", memePunchline: "Guiness book mein naam likh lo", memeDialogue: "“Aaj to main ne record tor diya!”", memeCaption: "Koi screenshot le lo." }
+          ]
+        },
+        {
+          id: "q6",
+          question: "6. Jab Amna ka gussa 100% ho to kaunsa dialogue sabse khatarnak hai?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "“Jaisi aapki marzi.” (matlab tabahi aane wali hai)", score: 25, toast: "Run! 🚨", sticker: "💣", stickerText: "Danger", memeTag: "Final Warning", memeStamp: "RED ALERT", memePunchline: "Is line ke baad defense kaam nahi karta", memeDialogue: "“Jaisi aapki marzi.”", memeCaption: "Chup rehna hi behtar hai." },
+            { label: "“Mujhe koi farq nahi parta.”", score: 25, toast: "Sabse bada jhoot 😭", sticker: "🎭", stickerText: "Acting", memeTag: "Drama", memeStamp: "CAP", memePunchline: "Dil mein poora cinema chal raha hai", memeDialogue: "“Mujhe koi farq nahi parta.”", memeCaption: "Aankhein sab bol deti hain." },
+            { label: "“Chhoro jaane do.”", score: 20, toast: "Case pending 🧊", sticker: "🥶", stickerText: "Frozen", memeTag: "Cold War", memeStamp: "NOTED", memePunchline: "Agle mahine phir khulegi ye file", memeDialogue: "“Chhoro jaane do.”", memeCaption: "Kabhi chhuti nahi hai ye baat." },
+            { label: "“Tum khud samajhdar ho.”", score: 20, toast: "Sarcasm max 😂", sticker: "😏", stickerText: "Burn", memeTag: "Roast", memeStamp: "KO", memePunchline: "Tareef nahi, taana laga hai", memeDialogue: "“Tum khud samajhdar ho.”", memeCaption: "Ab soch kar bolo." }
+          ]
+        },
+        {
+          id: "q7",
+          question: "7. Raat ke 2 bajay Amna ke dimaag mein kya chalta hai?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "2018 ki kisi random baat ka replay", score: 25, toast: "Flashback attack 🌙", sticker: "🧠", stickerText: "Replay", memeTag: "Overthink", memeStamp: "AWAKE", memePunchline: "Neend gayab, purane dialogues live", memeDialogue: "“Mujhe tab ye kehna chahiye tha!”", memeCaption: "Takiya bhi thak gaya." },
+            { label: "Biryani ya meetha mangwane ki sazish", score: 25, toast: "Midnight craving 🍲", sticker: "🤤", stickerText: "Craving", memeTag: "Food Court", memeStamp: "HUNGRY", memePunchline: "Rider dhundha ja raha hai", memeDialogue: "“Ek baar kha lun, bas.”", memeCaption: "Subah calorie guilt pakka." },
+            { label: "Apni hi zindagi ka movie trailer", score: 20, toast: "Director mode 🎬", sticker: "🎞️", stickerText: "Cinema", memeTag: "Main Lead", memeStamp: "ICONIC", memePunchline: "Background music full volume par", memeDialogue: "“Ek din sab dekhenge.”", memeCaption: "Sapne baray hain." },
+            { label: "Kuch nahi — bas switch off", score: 20, toast: "Peaceful legend 😴", sticker: "💤", stickerText: "Zen", memeTag: "Offline", memeStamp: "BLESSED", memePunchline: "Alarm ko bhi darr lagta hai", memeDialogue: "“Kal baat karte hain.”", memeCaption: "Sabse lucky option." }
+          ]
+        },
+        {
+          id: "q8",
+          question: "8. Rishtedaron ke samne Amna ka 'sweet bachcha' filter kab toot-ta hai?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "Jab koi 'shadi kab hai?' poochh le", score: 25, toast: "Instant alert 🚨", sticker: "👀", stickerText: "Side Eye", memeTag: "Rishta Radar", memeStamp: "BLOCKED", memePunchline: "Chai ka cup hath mein aur smile freeze", memeDialogue: "“Abhi to parhai/kaam chal raha hai!”", memeCaption: "Topic change karo foran." },
+            { label: "Jab koi uski plate se boti utha le", score: 25, toast: "Zero mercy 😂", sticker: "⚔️", stickerText: "War", memeTag: "Food Law", memeStamp: "NO MERCY", memePunchline: "Rishta gaya bhaar mein, pehle plate", memeDialogue: "“Apni le lo na!”", memeCaption: "Khane par koi compromise nahi." },
+            { label: "Jab 2 ghante baad bhi jaanay na dein", score: 20, toast: "Battery 1% 🪫", sticker: "🚪", stickerText: "Exit", memeTag: "Social Battery", memeStamp: "DRAINED", memePunchline: "Smile ab muscle spasm ban gayi", memeDialogue: "“Ammi chalo na ab!”", memeCaption: "Ghar jaane ki jaldi." },
+            { label: "Kabhi nahi — full angel", score: 20, toast: "Certified saint ✨", sticker: "😇", stickerText: "Saint", memeTag: "Halo", memeStamp: "APPROVED", memePunchline: "Aap to Amna ke fan lagte hain", memeDialogue: "“Shukriya itni izzat ka.”", memeCaption: "Dil rakh liya aapne." }
+          ]
+        },
+        {
+          id: "q9",
+          question: "9. Agar Amna ko 1 crore mil jayein to pehla kaam kya karegi?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "Pehle apna aur apnon ka VIP setup", score: 25, toast: "Solid dil 💖", sticker: "💎", stickerText: "VIP", memeTag: "Glow Up", memeStamp: "RICH", memePunchline: "Sabko treat aur khud ko sukoon", memeDialogue: "“Chalo ab sab set hai!”", memeCaption: "Dil sabse bada." },
+            { label: "Cart mein pare 50 items ek saath buy", score: 25, toast: "Checkout queen 🛍️", sticker: "💳", stickerText: "Sold Out", memeTag: "Shopping", memeStamp: "SPREE", memePunchline: "Delivery wale bhai ki eid ho gayi", memeDialogue: "“Sab zaroori tha!”", memeCaption: "Wishlist khali." },
+            { label: "Ek island rent par le kar 'no calls'", score: 25, toast: "Off-grid boss 🏝️", sticker: "🌴", stickerText: "Vanished", memeTag: "Peace", memeStamp: "ESCAPED", memePunchline: "Signal zero, khushi hundred", memeDialogue: "“2027 mein milte hain.”", memeCaption: "Best investment." },
+            { label: "Aadhe paise bank mein, aadhe ka roast", score: 20, toast: "Smart + funny 😂", sticker: "📈", stickerText: "Balanced", memeTag: "CEO", memeStamp: "SMART", memePunchline: "Financial literacy + full masti", memeDialogue: "“Hisab kitab pakka.”", memeCaption: "Aqlmand jawab." }
+          ]
+        },
+        {
+          id: "q10",
+          question: "10. Agar aap Amna ko koi raaz batayein to uski safe-keeping rating?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "Swiss bank se bhi zyada safe", score: 25, toast: "Vault sealed 🔐", sticker: "🤐", stickerText: "Locked", memeTag: "Trust", memeStamp: "SAFE", memePunchline: "Qabar tak raaz rahega", memeDialogue: "“Mera munh band hai.”", memeCaption: "100% bharosa." },
+            { label: "Sirf 1 bestie se 'yaar ye sun' ho ga", score: 20, toast: "Classic leak 😅", sticker: "🤫", stickerText: "Whisper", memeTag: "Peer Review", memeStamp: "LEAKED", memePunchline: "Ek aur kaan mein gaya bas", memeDialogue: "“Kisi ko mat batana!”", memeCaption: "Sab yehi kehte hain." },
+            { label: "Birthday party ki speech mein aayega", score: 15, toast: "Content alert 🎤", sticker: "🎭", stickerText: "Roasted", memeTag: "Spotlight", memeStamp: "EXPOSED", memePunchline: "Mic on aur aapki pol open", memeDialogue: "“Yaad hai na tumne…”", memeCaption: "Khud zimmedar hain aap." },
+            { label: "3 min baad RAM clear — bhool gayi", score: 20, toast: "Goldfish mode 🐠", sticker: "🫧", stickerText: "Wiped", memeTag: "404", memeStamp: "FORGOT", memePunchline: "Kya raaz tha? Bhool gayi", memeDialogue: "“Dobara batao kya tha?”", memeCaption: "Safe hi raha phir to." }
+          ]
+        },
+        {
+          id: "q11",
+          question: "11. Outing ya trip mein Amna ka sabse zaroori department kaunsa?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "Gaane, vibes aur main-character angles", score: 25, toast: "Trip director 🎶", sticker: "🚗", stickerText: "Aux King", memeTag: "Roadtrip", memeStamp: "VIBE", memePunchline: "Playlist ke bina safar adhoora", memeDialogue: "“Next song mera!”", memeCaption: "Energy full set." },
+            { label: "Snacks, wipes aur emergency bag", score: 25, toast: "Mom energy 🎒", sticker: "🧃", stickerText: "Prepared", memeTag: "Logistics", memeStamp: "MVP", memePunchline: "Har musibat ka ilaj bag mein", memeDialogue: "“Main ne pehle hi rakh liya tha!”", memeCaption: "Sabka khayal." },
+            { label: "Window seat par permanent kabza", score: 20, toast: "No negotiation 🪟", sticker: "🌤️", stickerText: "Reserved", memeTag: "Seat War", memeStamp: "CLAIMED", memePunchline: "Middle seat kisi aur ke liye", memeDialogue: "“Ye meri jagah hai!”", memeCaption: "Purana qanoon." },
+            { label: "Aadhe rastay mein ghore bech kar sona", score: 20, toast: "Power nap pro 😴", sticker: "💤", stickerText: "AFK", memeTag: "Sleep Mode", memeStamp: "CHARGING", memePunchline: "Pahunchne par jaga dena", memeDialogue: "“Abhi aankhein band hain.”", memeCaption: "Full comfort." }
+          ]
+        },
+        {
+          id: "q12",
+          question: "12. Birthday par kaunsa wish Amna ko sabse zyada cringy lagta hai?",
+          dodgeOptionIndex: 0,
+          options: [
+            { label: "Copy-paste 'HBD 🎂✨' forward", score: 10, toast: "Button bhaag gaya 💀", sticker: "🗑️", stickerText: "NPC Msg", memeTag: "Low Effort", memeStamp: "SKIPPED", memePunchline: "Ye wala message 50 logon ko gaya", memeDialogue: "“Kam se kam naam to likh dete!”", memeCaption: "Effort zero." },
+            { label: "Dil se likha hua real aur pyara note", score: 25, toast: "Straight to heart 💖", sticker: "💌", stickerText: "Top Tier", memeTag: "Core Memory", memeStamp: "LOVED", memePunchline: "Screenshot save ho gaya", memeDialogue: "“Bohot shukriya, sach mein!”", memeCaption: "Ye kabhi purana nahi hota." },
+            { label: "Cake + full shor + surprise", score: 25, toast: "Birthday blast 🎂", sticker: "🎉", stickerText: "Party", memeTag: "Celebration", memeStamp: "LIT", memePunchline: "Mohalle ko bhi pata chal gaya", memeDialogue: "“Chalo cake kato!”", memeCaption: "Full hype." },
+            { label: "Zero drama aur full sukoon", score: 25, toast: "Best gift 🕊️", sticker: "✨", stickerText: "Peace", memeTag: "VIP Gift", memeStamp: "BLESSED", memePunchline: "Aaj koi tension nahi", memeDialogue: "“Bas aisa hi rahe!”", memeCaption: "Sabse pyari dua." }
+          ]
+        },
+        {
+          id: "q13",
+          question: "13. Jab koi Amna ko 'bohot samajhdar' kahe to andar kya chalta hai?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "Bahar se smile, andar se 5 saal ka bachcha", score: 25, toast: "Too real 😭", sticker: "🧸", stickerText: "Inner Kid", memeTag: "Adulting", memeStamp: "RELATABLE", memePunchline: "Umar barh gayi, harkatein wahi", memeDialogue: "“Mujhe to khud nahi pata!”", memeCaption: "Dil se baccha." },
+            { label: "Waqt ke thappar ne sikhaya hai", score: 25, toast: "Respect 🫡", sticker: "🌱", stickerText: "Growth", memeTag: "Character Arc", memeStamp: "STRONG", memePunchline: "Har saal aur zyada solid", memeDialogue: "“Ab seekh gayi hoon.”", memeCaption: "Fakhar wali baat." },
+            { label: "Koi kaam dalwane ka drama lagta hai", score: 20, toast: "Trap radar 🪤", sticker: "👀", stickerText: "Suspicious", memeTag: "Alert", memeStamp: "CAUTION", memePunchline: "Achanak tareef matlab kaam hai", memeDialogue: "“Haan bolo kya kaam hai?”", memeCaption: "Shaq bilkul sahi." },
+            { label: "Apni vibe = asli maturity", score: 20, toast: "Boss move 👑", sticker: "💅", stickerText: "CEO", memeTag: "Confidence", memeStamp: "ICON", memePunchline: "Rules khud likhne ka mood", memeDialogue: "“Meri marzi!”", memeCaption: "Full power." }
+          ]
+        },
+        {
+          id: "q14",
+          question: "14. Amna ka overthinking radar kis ek text par bajne lagta hai?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "“Sunno… ek baat kehni thi”", score: 25, toast: "Heart attack 💀", sticker: "💓", stickerText: "Panic", memeTag: "Jump Scare", memeStamp: "CRITICAL", memePunchline: "30 sec mein poori kahani ban gayi", memeDialogue: "“Kya hua?! Bolo jaldi!”", memeCaption: "Aakhir mein nikla kuch nahi." },
+            { label: "Raat ko takiya lagate hi", score: 25, toast: "Universal truth 🌙", sticker: "🧠", stickerText: "1:30 AM", memeTag: "Midnight", memeStamp: "AWAKE", memePunchline: "Neend ka button gayab", memeDialogue: "“So jao Amna, kal sochna!”", memeCaption: "Par kaun sunta hai." },
+            { label: "Submit karne ke 2 min baad", score: 20, toast: "Relatable 😅", sticker: "🔁", stickerText: "Recheck", memeTag: "Bug Report", memeStamp: "OOPS", memePunchline: "Kya main ne spelling ghalat likhi?", memeDialogue: "“Ek baar aur check kar lun!”", memeCaption: "Classic loop." },
+            { label: "Kam hi hota hai, full chill", score: 20, toast: "Lucky charm 🍀", sticker: "😌", stickerText: "Unbothered", memeTag: "Zen", memeStamp: "CHILL", memePunchline: "Tension ko bhi chutti de di", memeDialogue: "“Sab khair hai.”", memeCaption: "Wah bhai." }
+          ]
+        },
+        {
+          id: "q15",
+          question: "15. Birthday dua mein Amna ke liye sabse pehle kya mangna chahiye?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "Sehat, sukoon aur apnon ka saath", score: 25, toast: "Dil jeet liya 🤍", sticker: "🤲", stickerText: "Ameen", memeTag: "Dua", memeStamp: "BLESSED", memePunchline: "Is se barh kar kuch nahi", memeDialogue: "“Ameen, sum-ameen!”", memeCaption: "Sachay dil ki dua." },
+            { label: "Career mein bada level-up", score: 25, toast: "Big moves 🚀", sticker: "📈", stickerText: "Level Up", memeTag: "Success", memeStamp: "RISING", memePunchline: "Mehnat ka phal ab double", memeDialogue: "“Ab showtime hai!”", memeCaption: "Aagay hi aagay." },
+            { label: "Zero deadlines, unlimited trips", score: 25, toast: "Dream life ✈️", sticker: "🧳", stickerText: "Passport", memeTag: "Goals", memeStamp: "APPROVED", memePunchline: "Calendar khali, dil bhara hua", memeDialogue: "“Pack kar lun bag?”", memeCaption: "Full vibe." },
+            { label: "3 extra wishes ka loophole", score: 20, toast: "Smart hack 😂", sticker: "🧞‍♀️", stickerText: "Hack", memeTag: "Loophole", memeStamp: "CLEVER", memePunchline: "Terms & conditions check", memeDialogue: "“Ek aur mang lun?”", memeCaption: "Chalak bro." }
+          ]
+        },
+        {
+          id: "q16",
+          question: "16. Jhoot pakarne mein Amna ka level kya hai?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "FBI + CID dono fail hain", score: 25, toast: "Exposed 🕵️‍♀️", sticker: "🚨", stickerText: "Busted", memeTag: "Detective", memeStamp: "CAUGHT", memePunchline: "Ek lafz se poora case khul jata hai", memeDialogue: "“Sach batao, warna…”", memeCaption: "Bachne ka rasta nahi." },
+            { label: "Chup rehti hai, par file save hai", score: 25, toast: "Silent killer 👀", sticker: "🧊", stickerText: "Noted", memeTag: "Archive", memeStamp: "RECORDED", memePunchline: "Reaction baad mein aayega", memeDialogue: "“Acha, theek hai.”", memeCaption: "Khatarnak khamoshi." },
+            { label: "Apnon par aankh band kar ke trust", score: 20, toast: "Core bond ✨", sticker: "🛡️", stickerText: "Trusted", memeTag: "Inner Circle", memeStamp: "LOYAL", memePunchline: "Jhoot ki zaroorat hi nahi", memeDialogue: "“Tum par bharosa hai.”", memeCaption: "Izzat bachaye rakhna." },
+            { label: "Khud has kar pol khol deti hai", score: 20, toast: "Zero poker face 😂", sticker: "🤭", stickerText: "Oops", memeTag: "Blunder", memeStamp: "LAUGHING", memePunchline: "Serious rehna bas mein nahi", memeDialogue: "“Sorry, main has di!”", memeCaption: "Sabse pyari galti." }
+          ]
+        },
+        {
+          id: "q17",
+          question: "17. Agar Amna ka birthday ek film ka scene hota to kaunsa?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "Golden hour slow-mo + full smile", score: 25, toast: "Main character ✨", sticker: "🎬", stickerText: "Iconic", memeTag: "Cinema", memeStamp: "HIT", memePunchline: "Camera zoom aur applause", memeDialogue: "“Kya din hai aaj!”", memeCaption: "Blockbuster vibe." },
+            { label: "Confetti rain + doston ka shor", score: 25, toast: "Party mode 🎊", sticker: "🥳", stickerText: "Blast", memeTag: "Finale", memeStamp: "LIT", memePunchline: "Sab ek saath HBD bolte hue", memeDialogue: "“Aao sab saath!”", memeCaption: "Full masti." },
+            { label: "Corner se shy wave + tea cup", score: 20, toast: "Classic Amna 🌸", sticker: "☕", stickerText: "Soft", memeTag: "Indie Film", memeStamp: "CUTE", memePunchline: "Shor kam, sukoon zyada", memeDialogue: "“Bas itna hi kaafi hai.”", memeCaption: "Pyara scene." },
+            { label: "Boss entry + new era start", score: 25, toast: "New chapter 🔥", sticker: "👑", stickerText: "Boss", memeTag: "Sequel", memeStamp: "READY", memePunchline: "Agla saal aur bhi zabardast", memeDialogue: "“Ab dekho aage kya hota hai!”", memeCaption: "Superhit." }
+          ]
+        },
+        {
+          id: "q18",
+          question: "18. Aakhri faisla: adalat ka verdict kya hai?",
+          dodgeOptionIndex: null,
+          options: [
+            { label: "Day-1 witness — har waqt saath", score: 25, toast: "Case closed 💖", sticker: "🏅", stickerText: "VIP", memeTag: "Verdict", memeStamp: "100% REAL", memePunchline: "Amna ko aap par fakhar hai", memeDialogue: "“Tum sach mein best ho!”", memeCaption: "Polaroid ke haqdar." },
+            { label: "Roast bhi karenge, stand bhi lenge", score: 25, toast: "Best combo 😂", sticker: "🫶", stickerText: "Duo", memeTag: "Verdict", memeStamp: "APPROVED", memePunchline: "Dosti aur rishta dono solid", memeDialogue: "“Aise hi rehna!”", memeCaption: "Ab apna note likhein." },
+            { label: "Admin feed mein naam pakka", score: 25, toast: "Saved! 📋", sticker: "✍️", stickerText: "Logged", memeTag: "Verdict", memeStamp: "RECORDED", memePunchline: "Aapka score live feed mein", memeDialogue: "“Sab dekh liya main ne!”", memeCaption: "Pol khul gayi." },
+            { label: "18/18 clear — Polaroid time", score: 25, toast: "Confetti rain! 🎊", sticker: "👑", stickerText: "Champion", memeTag: "Verdict", memeStamp: "GG", memePunchline: "Chalein ab Polaroid banate hain", memeDialogue: "“Ab photo aur dua lagao!”", memeCaption: "Final round." }
+          ]
+        }
+      ]
+    };
+
+    const ADMIN_PASSCODE = "amna2026";
+    const QUIZ_ACCESS_PIN = "amna2027"; // Apni marzi ka code yahan se change kar sakte hain
+
+    // =========================================================================
+    // 2. APPLICATION STATE (IN-MEMORY + FIRESTORE SYNC)
+    // =========================================================================
+    const state = {
+      sessionId: crypto.randomUUID(),
+      friendName: "",
+      currentIndex: 0,
+      answers: {}, // { [questionId]: { label, score } }
+      endingNote: "",
+      togetherPhotoUrl: "",
+      togetherPhotoData: "",
+      dodgeCount: 0,
+      submissions: [],
+      user: null,
+      db: null,
+      appId: typeof __app_id !== "undefined" ? __app_id : "default-app-id"
+    };
+
+    // DOM References
+    const introScreen = document.getElementById("intro-screen");
+    const questionScreen = document.getElementById("question-screen");
+    const resultScreen = document.getElementById("result-screen");
+    const friendNameInput = document.getElementById("friend-name");
+    const nameError = document.getElementById("name-error");
+    const qCounter = document.getElementById("q-counter");
+    const vibeScoreBadge = document.getElementById("vibe-score-badge");
+    const progressBar = document.getElementById("progress-bar");
+    const qText = document.getElementById("q-text");
+    const optionsContainer = document.getElementById("options-container");
+    const prevBtn = document.getElementById("prev-btn");
+    const nextBtn = document.getElementById("next-btn");
+    const toastEl = document.getElementById("toast");
+    let autoAdvanceTimeout = null;
+    let autoAdvanceCountdown = null;
+
+    function advanceAfterPopup() {
+      closeMemePopup();
+      if (state.currentIndex < MEDIA_CONFIG.questions.length - 1) {
+        state.currentIndex += 1;
+        renderQuestion();
+      } else {
+        renderResultScreen();
+      }
+    }
+
+    // =========================================================================
+    // 3. VISUAL EFFECTS (SPARKLES, CONFETTI, TOASTS)
+    // =========================================================================
+    function createSparkles() {
+      const layer = document.getElementById("sparkles-layer");
+      const glyphs = ["✨", "💖", "🌸", "⭐", "🪩", "🎀"];
+      for (let i = 0; i < 18; i++) {
+        const el = document.createElement("div");
+        el.className = "sparkle text-lg sm:text-2xl";
+        el.textContent = glyphs[i % glyphs.length];
+        el.style.left = `${Math.random() * 96}%`;
+        el.style.top = `${Math.random() * 94}%`;
+        el.style.setProperty("--dur", `${5 + Math.random() * 6}s`);
+        el.style.setProperty("--delay", `${Math.random() * 4}s`);
+        layer.appendChild(el);
+      }
+    }
+
+    function burstConfetti(count = 48) {
+      const layer = document.getElementById("confetti-layer");
+      const colors = ["#ff4fd8", "#ffd166", "#7c5cff", "#06d6a0", "#ffffff", "#ff758f"];
+      for (let i = 0; i < count; i++) {
+        const piece = document.createElement("div");
+        piece.className = "confetti-piece";
+        piece.style.left = `${Math.random() * 100}vw`;
+        piece.style.backgroundColor = colors[i % colors.length];
+        piece.style.setProperty("--fall-dur", `${1.8 + Math.random() * 1.8}s`);
+        piece.style.animationDelay = `${Math.random() * 0.35}s`;
+        layer.appendChild(piece);
+        setTimeout(() => piece.remove(), 3800);
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      toastEl.textContent = message;
+      toastEl.classList.remove("hidden");
+      toastEl.classList.add("pop-in");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toastEl.classList.add("hidden");
+        toastEl.classList.remove("pop-in");
+      }, 2400);
+    }
+
+    // =========================================================================
+    // 4. FIREBASE INITIALIZATION & REAL-TIME SYNC
+    // =========================================================================
+    async function initFirebase() {
+      const statusEl = document.getElementById("cloud-status");
+      try {
+        if (typeof __firebase_config === "undefined") {
+          statusEl.textContent = "☁️ Local Preview Mode";
+          return;
+        }
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+        state.db = db;
+
+        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+
+        state.user = auth.currentUser;
+        statusEl.textContent = "☁️ Live Sync Active";
+
+        const colRef = collection(db, "artifacts", state.appId, "public", "data", "amna_quiz_results");
+        onSnapshot(
+          colRef,
+          (snapshot) => {
+            const rows = [];
+            snapshot.forEach((docSnap) => rows.push({ id: docSnap.id, ...docSnap.data() }));
+            rows.sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+            state.submissions = rows;
+            renderAdminSubmissions();
+          },
+          (err) => {
+            console.error("Firestore listener error:", err);
+            statusEl.textContent = "☁️ Sync Warning";
+          }
+        );
+      } catch (err) {
+        console.error("Firebase init error:", err);
+        statusEl.textContent = "☁️ Offline Mode";
+      }
+    }
+
+    async function saveSubmissionToCloud(isComplete = false) {
+      const safePhotoData =
+        state.togetherPhotoData && state.togetherPhotoData.length < 700000
+          ? state.togetherPhotoData
+          : "";
+      const payload = {
+        sessionId: state.sessionId,
+        friendName: state.friendName || "Anonymous Friend",
+        answers: state.answers,
+        vibeScore: calculateVibeScore(),
+        endingNote: state.endingNote.trim(),
+        togetherPhotoData: safePhotoData,
+        hasTogetherPhoto: Boolean(state.togetherPhotoUrl || safePhotoData),
+        dodgeCount: state.dodgeCount,
+        completed: isComplete,
+        updatedAt: Date.now()
+      };
+
+      // Also keep a local session copy in memory list if offline
+      const existingIdx = state.submissions.findIndex((s) => s.sessionId === state.sessionId);
+      if (existingIdx >= 0) {
+        state.submissions[existingIdx] = payload;
+      } else {
+        state.submissions.unshift(payload);
+      }
+      renderAdminSubmissions();
+
+      if (!state.db || !state.user) return;
+      try {
+        const docRef = doc(state.db, "artifacts", state.appId, "public", "data", "amna_quiz_results", state.sessionId);
+        await setDoc(docRef, payload, { merge: true });
+      } catch (err) {
+        console.error("Failed to save submission:", err);
+      }
+    }
+
+    // =========================================================================
+    // 5. QUIZ LOGIC & RENDERING
+    // =========================================================================
+    function calculateVibeScore() {
+      const total = Object.values(state.answers).reduce((sum, item) => sum + (item?.score || 0), 0);
+      const maxScore = MEDIA_CONFIG.questions.length * 25;
+      return Math.min(100, Math.round((total / maxScore) * 100));
+    }
+
+    function renderQuestion() {
+      const q = MEDIA_CONFIG.questions[state.currentIndex];
+      const total = MEDIA_CONFIG.questions.length;
+      const score = calculateVibeScore();
+      const answeredCount = Object.keys(state.answers).length;
+
+      qCounter.textContent = `Sawal ${state.currentIndex + 1} of ${total}`;
+      vibeScoreBadge.textContent = `Vibe Meter: ${score}%`;
+      const streakEl = document.getElementById("streak-badge");
+      if (streakEl) streakEl.textContent = `🔥 Answered: ${answeredCount}/${total}`;
+      progressBar.style.width = `${((state.currentIndex + 1) / total) * 100}%`;
+      qText.textContent = q.question;
+
+      optionsContainer.innerHTML = "";
+      const selected = state.answers[q.id];
+
+      q.options.forEach((opt, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        const isSelected = selected?.label === opt.label;
+        btn.className = `wobble-hover text-left rounded-2xl px-5 py-4 font-semibold text-sm sm:text-base transition border cursor-pointer ${
+          isSelected
+            ? "bg-gradient-to-r from-pink-500/40 to-purple-500/40 border-pink-300 shadow-lg shadow-pink-500/20"
+            : "bg-white/10 hover:bg-white/20 border-white/20"
+        }`;
+        btn.textContent = opt.label;
+
+        // Dodge trick on playful options
+        if (q.dodgeOptionIndex === idx) {
+          const dodge = () => {
+            if (state.dodgeCount >= 3) return;
+            state.dodgeCount += 1;
+            const dx = (Math.random() > 0.5 ? 1 : -1) * (40 + Math.random() * 60);
+            const dy = (Math.random() > 0.5 ? 1 : -1) * (16 + Math.random() * 24);
+            btn.style.transform = `translate(${dx}px, ${dy}px)`;
+            showToast("Arre! Button bhaag gaya 😂 Dobara try karein!");
+          };
+          btn.addEventListener("mouseenter", dodge);
+          btn.addEventListener("touchstart", (e) => {
+            if (state.dodgeCount < 3) {
+              e.preventDefault();
+              dodge();
+            }
+          }, { passive: false });
+        }
+
+        btn.addEventListener("click", () => {
+          state.answers[q.id] = { label: opt.label, score: opt.score };
+          vibeScoreBadge.textContent = `Vibe Meter: ${calculateVibeScore()}%`;
+          nextBtn.disabled = false;
+          const popupTag = opt.memeTag || "Meme Reaction";
+          const popupStamp = opt.memeStamp || "EXPOSED";
+          const popupPunchline = opt.memePunchline || opt.label;
+          const popupDialogue = opt.memeDialogue || "";
+          const popupCaption = opt.memeCaption || opt.toast;
+          openMemePopup(
+            popupTag,
+            popupPunchline,
+            popupCaption,
+            opt.sticker || "😂",
+            opt.stickerText || "WA Sticker",
+            popupStamp,
+            popupDialogue
+          );
+          renderQuestion();
+        });
+
+        optionsContainer.appendChild(btn);
+      });
+
+      prevBtn.disabled = state.currentIndex === 0;
+      nextBtn.disabled = !selected;
+      nextBtn.textContent = state.currentIndex === total - 1 ? "Polaroid Dekhein ✨" : "Agla Sawal →";
+    }
+    function openMemePopup(
+      tag,
+      punchline,
+      caption,
+      emoji = "😂",
+      stickerLabel = "WA Sticker",
+      stampText = "EXPOSED",
+      dialogueText = ""
+    ) {
+      clearTimeout(autoAdvanceTimeout);
+      clearInterval(autoAdvanceCountdown);
+
+      const modal = document.getElementById("meme-modal");
+      const tagEl = document.getElementById("meme-top-tag");
+      const stampEl = document.getElementById("meme-stamp");
+      const punchlineEl = document.getElementById("meme-modal-punchline");
+      const dialogueEl = document.getElementById("meme-modal-dialogue");
+      const cap = document.getElementById("meme-modal-caption");
+      const emojiEl = document.getElementById("sticker-emoji");
+      const labelEl = document.getElementById("sticker-label");
+      const timerEl = document.getElementById("auto-next-timer");
+      const badgeEl = document.getElementById("wa-sticker-badge");
+
+      if (emojiEl) emojiEl.textContent = emoji;
+      if (labelEl) labelEl.textContent = stickerLabel;
+      if (badgeEl) {
+        badgeEl.classList.remove("wa-sticker");
+        void badgeEl.offsetWidth;
+        badgeEl.classList.add("wa-sticker");
+      }
+
+      tagEl.textContent = tag;
+      if (stampEl) {
+        stampEl.textContent = stampText;
+        stampEl.classList.remove("verdict-stamp");
+        void stampEl.offsetWidth;
+        stampEl.classList.add("verdict-stamp");
+      }
+      punchlineEl.textContent = punchline;
+      if (dialogueEl) dialogueEl.textContent = dialogueText;
+      cap.textContent = caption;
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+
+      let remainingMs = 1700;
+      timerEl.textContent = `Auto-next ${(remainingMs / 1000).toFixed(1)}s`;
+      autoAdvanceCountdown = setInterval(() => {
+        remainingMs = Math.max(0, remainingMs - 100);
+        timerEl.textContent = `Auto-next ${(remainingMs / 1000).toFixed(1)}s`;
+      }, 100);
+
+      autoAdvanceTimeout = setTimeout(() => {
+        advanceAfterPopup();
+      }, 1700);
+    }
+
+    function closeMemePopup() {
+      clearTimeout(autoAdvanceTimeout);
+      clearInterval(autoAdvanceCountdown);
+      const modal = document.getElementById("meme-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function renderResultScreen() {
+      introScreen.classList.add("hidden");
+      questionScreen.classList.add("hidden");
+      resultScreen.classList.remove("hidden");
+      resultScreen.classList.add("pop-in");
+
+      const score = calculateVibeScore();
+      const verdict =
+        score >= 85
+          ? "VIP Bestie / Family Favorite — Amna isko zaroor frame karegi!"
+          : score >= 60
+          ? "Solid Vibe Check — Full birthday energy approve ho gayi."
+          : "Chaotic Neutral — Cake cutting ki dawat phir bhi pakki!";
+
+      document.getElementById("vibe-verdict").textContent = verdict;
+      updatePolaroidPreview();
+      burstConfetti(75);
+      saveSubmissionToCloud(true);
+    }
+
+    function downloadStoryPolaroid(sub) {
+      const canvas = document.createElement("canvas");
+      canvas.width = 1080;
+      canvas.height = 1920;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return;
+
+      const grad = ctx.createLinearGradient(0, 0, 1080, 1920);
+      grad.addColorStop(0, "#1d0933");
+      grad.addColorStop(0.55, "#4d1968");
+      grad.addColorStop(1, "#8f1d6b");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, 1080, 1920);
+
+      ctx.fillStyle = "rgba(255,255,255,0.12)";
+      ctx.font = "700 34px Inter, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("AMNA'S BIRTHDAY VIBE CHECK ✨", 540, 140);
+
+      // Polaroid frame
+      ctx.save();
+      ctx.translate(540, 960);
+      ctx.rotate(-0.02);
+      ctx.fillStyle = "#fff9f5";
+      ctx.fillRect(-430, -640, 860, 1220);
+
+      // Photo area
+      ctx.fillStyle = "#2d0f43";
+      ctx.fillRect(-385, -595, 770, 770);
+
+      const drawPolaroidText = () => {
+        ctx.fillStyle = "#241136";
+        ctx.textAlign = "left";
+        ctx.font = "700 68px Caveat, cursive";
+        ctx.fillText("Salgirah Mubarak Amna! 🎂", -385, 285);
+
+        ctx.fillStyle = "#5b2a86";
+        ctx.font = "600 50px Caveat, cursive";
+        const quote = `“${(sub.endingNote || "Best memories together!").slice(0, 110)}”`;
+        ctx.fillText(quote.slice(0, 42), -385, 370);
+        if (quote.length > 42) {
+          ctx.fillText(quote.slice(42, 84), -385, 435);
+        }
+
+        ctx.fillStyle = "#7c3aed";
+        ctx.font = "700 30px Inter, sans-serif";
+        ctx.fillText(`Az: ${sub.friendName || "Dost"} • Vibe: ${sub.vibeScore || 0}%`, -385, 525);
+        ctx.restore();
+
+        const link = document.createElement("a");
+        link.download = `amna-story-${(sub.friendName || "polaroid").toLowerCase().replace(/[^a-z0-9]+/g, "-")}.png`;
+        link.href = canvas.toDataURL("image/png");
+        link.click();
+        showToast("Story Polaroid PNG download ho gaya 📱");
+      };
+
+      const photoSrc = sub.togetherPhotoData || state.togetherPhotoUrl || MEDIA_CONFIG.polaroidPhoto;
+      const img = new Image();
+      img.crossOrigin = "anonymous";
+      img.onload = () => {
+        ctx.drawImage(img, -385, -595, 770, 770);
+        drawPolaroidText();
+      };
+      img.onerror = drawPolaroidText;
+      img.src = photoSrc;
+    }
+
+    function updatePolaroidPreview() {
+      const score = calculateVibeScore();
+      const note = state.endingNote.trim() || "Apna custom message yahan aayega...";
+      const who = state.friendName || "Aap";
+      const introPhotoEl = document.getElementById("intro-bday-photo");
+      if (introPhotoEl) introPhotoEl.src = MEDIA_CONFIG.polaroidPhoto;
+      document.getElementById("polaroid-img").src = state.togetherPhotoUrl || MEDIA_CONFIG.polaroidPhoto;
+      document.getElementById("polaroid-photo-label").textContent = `Amna + ${who}`;
+      document.getElementById("polaroid-quote").textContent = `"${note}"`;
+      document.getElementById("polaroid-meta").textContent =
+        `Az: ${who} • Vibe Score: ${score}%`;
+    }
+
+    // =========================================================================
+    // 6. PHOTO / MEME CUSTOMIZER EDITOR
+    // =========================================================================
+    function renderMediaEditor() {
+      const list = document.getElementById("media-editor-list");
+      list.innerHTML = "";
+
+      // Polaroid image row
+      const polaroidRow = document.createElement("div");
+      polaroidRow.className = "glass-soft rounded-2xl p-4 space-y-2";
+      polaroidRow.innerHTML = `
+        <p class="text-sm font-bold text-pink-200">Final Polaroid Photo</p>
+        <div class="flex flex-col sm:flex-row gap-2">
+          <input type="url" value="${MEDIA_CONFIG.polaroidPhoto}" data-target="polaroid" class="flex-1 rounded-xl bg-black/30 border border-white/20 px-3 py-2 text-xs text-white" />
+          <label class="rounded-xl bg-white/15 hover:bg-white/25 px-3 py-2 text-xs font-semibold text-center cursor-pointer">
+            Upload File
+            <input type="file" accept="image/*" data-file-target="polaroid" class="hidden" />
+          </label>
+        </div>
+      `;
+      list.appendChild(polaroidRow);
+
+      MEDIA_CONFIG.questions.forEach((q, idx) => {
+        const row = document.createElement("div");
+        row.className = "glass-soft rounded-2xl p-4 space-y-2";
+        const currentUrl = q.options?.[0]?.memeUrl || q.memeUrl || "";
+        row.innerHTML = `
+          <p class="text-sm font-bold text-pink-200">Question ${idx + 1} Pop-Up</p>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input type="url" value="${currentUrl}" data-q-index="${idx}" class="flex-1 rounded-xl bg-black/30 border border-white/20 px-3 py-2 text-xs text-white" />
+            <label class="rounded-xl bg-white/15 hover:bg-white/25 px-3 py-2 text-xs font-semibold text-center cursor-pointer">
+              Upload File
+              <input type="file" accept="image/*" data-file-q="${idx}" class="hidden" />
+            </label>
+          </div>
+        `;
+        list.appendChild(row);
+      });
+
+      list.querySelectorAll("input[type='url']").forEach((input) => {
+        input.addEventListener("change", () => {
+          const val = input.value.trim();
+          if (!val) return;
+          if (input.dataset.target === "polaroid") {
+            MEDIA_CONFIG.polaroidPhoto = val;
+            updatePolaroidPreview();
+          } else if (input.dataset.qIndex !== undefined) {
+            const qObj = MEDIA_CONFIG.questions[Number(input.dataset.qIndex)];
+            qObj.memeUrl = val;
+            if (Array.isArray(qObj.options)) {
+              qObj.options.forEach((o) => { o.memeUrl = val; });
+            }
+          }
+          showToast("Image URL updated ✨");
+        });
+      });
+
+      list.querySelectorAll("input[type='file']").forEach((fileInput) => {
+        fileInput.addEventListener("change", () => {
+          const file = fileInput.files?.[0];
+          if (!file) return;
+          const objectUrl = URL.createObjectURL(file);
+          if (fileInput.dataset.fileTarget === "polaroid") {
+            MEDIA_CONFIG.polaroidPhoto = objectUrl;
+            updatePolaroidPreview();
+          } else if (fileInput.dataset.fileQ !== undefined) {
+            const qObj = MEDIA_CONFIG.questions[Number(fileInput.dataset.fileQ)];
+            qObj.memeUrl = objectUrl;
+            if (Array.isArray(qObj.options)) {
+              qObj.options.forEach((o) => { o.memeUrl = objectUrl; });
+            }
+          }
+          renderMediaEditor();
+          showToast("Uploaded photo ready for pop-ups 🖼️");
+        });
+      });
+    }
+
+    // =========================================================================
+    // 7. SECRET ADMIN DASHBOARD RENDERING
+    // =========================================================================
+    function renderAdminSubmissions() {
+      const countEl = document.getElementById("submission-count");
+      const listEl = document.getElementById("submissions-list");
+      countEl.textContent = `${state.submissions.length} Submission${state.submissions.length === 1 ? "" : "s"}`;
+
+      if (!state.submissions.length) {
+        listEl.innerHTML = `<p class="text-sm text-purple-200 col-span-full">No submissions yet. Share the quiz link with friends!</p>`;
+        return;
+      }
+
+      listEl.innerHTML = state.submissions
+        .map((sub, idx) => {
+          const answersSummary = Object.entries(sub.answers || {})
+            .map(([k, v]) => `<li><span class="text-pink-300">${k.toUpperCase()}:</span> ${v.label}</li>`)
+            .join("");
+          const previewImg = sub.togetherPhotoData || MEDIA_CONFIG.polaroidPhoto;
+          return `
+            <article class="glass-soft rounded-2xl p-4 space-y-3 border border-white/15">
+              <div class="flex items-center justify-between gap-2">
+                <h4 class="font-extrabold text-base text-white">${escapeHtml(sub.friendName || "Anonymous")}</h4>
+                <span class="rounded-full bg-pink-500/30 px-3 py-0.5 text-xs font-bold text-pink-200">${sub.vibeScore || 0}% Vibe</span>
+              </div>
+              <div class="rounded-xl bg-[#fff9f5] p-2.5 text-[#1f1428] shadow-md">
+                <img src="${previewImg}" alt="Polaroid preview" class="w-full h-36 object-cover rounded-lg mb-2" onerror="this.src='${MEDIA_CONFIG.polaroidPhoto}'" />
+                <p class="handwriting text-xl leading-tight font-bold">“${escapeHtml(sub.endingNote || "No note left yet.")}”</p>
+              </div>
+              <button type="button" data-story-idx="${idx}" class="download-story-btn w-full rounded-xl bg-gradient-to-r from-amber-400 to-pink-500 py-2 text-xs font-extrabold text-purple-950 cursor-pointer">
+                📱 Download 9:16 Story Polaroid
+              </button>
+              <ul class="text-xs text-purple-100 space-y-1 pt-1">${answersSummary}</ul>
+            </article>
+          `;
+        })
+        .join("");
+
+      listEl.querySelectorAll(".download-story-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const sub = state.submissions[Number(btn.dataset.storyIdx)];
+          if (sub) downloadStoryPolaroid(sub);
+        });
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    function copyTextFallback(text, statusTarget) {
+      const temp = document.createElement("textarea");
+      temp.value = text;
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand("copy");
+        statusTarget.textContent = "Copied to clipboard! ✨";
+      } catch (err) {
+        statusTarget.textContent = "Could not copy automatically.";
+      }
+      document.body.removeChild(temp);
+    }
+
+    // =========================================================================
+    // 8. EVENT WIRING
+    // =========================================================================
+    // Secret Quiz PIN Lock Logic
+    const pinOverlay = document.getElementById("pin-lock-overlay");
+    const pinInput = document.getElementById("quiz-pin-input");
+    const pinError = document.getElementById("quiz-pin-error");
+    const pinBtn = document.getElementById("quiz-pin-btn");
+
+    function unlockQuizWithPin() {
+      const entered = (pinInput?.value || "").trim().toLowerCase();
+      if (entered === QUIZ_ACCESS_PIN.toLowerCase()) {
+        pinError.classList.add("hidden");
+        pinOverlay.classList.add("hidden");
+        burstConfetti(35);
+      } else {
+        pinError.classList.remove("hidden");
+        pinInput.focus();
+      }
+    }
+
+    if (pinBtn) pinBtn.addEventListener("click", unlockQuizWithPin);
+    if (pinInput) {
+      pinInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") unlockQuizWithPin();
+      });
+    }
+
+    document.getElementById("intro-photo-input").addEventListener("change", (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const objectUrl = URL.createObjectURL(file);
+      MEDIA_CONFIG.polaroidPhoto = objectUrl;
+      updatePolaroidPreview();
+      showToast("Aapki birthday photo start screen par lag gayi 🎂✨");
+    });
+
+    document.getElementById("start-btn").addEventListener("click", () => {
+      const name = friendNameInput.value.trim();
+      if (!name) {
+        nameError.classList.remove("hidden");
+        friendNameInput.focus();
+        return;
+      }
+      nameError.classList.add("hidden");
+      state.friendName = name;
+      introScreen.classList.add("hidden");
+      questionScreen.classList.remove("hidden");
+      saveSubmissionToCloud(false);
+      renderQuestion();
+    });
+
+    prevBtn.addEventListener("click", () => {
+      if (state.currentIndex > 0) {
+        state.currentIndex -= 1;
+        renderQuestion();
+      }
+    });
+
+    nextBtn.addEventListener("click", () => {
+      const q = MEDIA_CONFIG.questions[state.currentIndex];
+      if (!state.answers[q.id]) return;
+      if (state.currentIndex < MEDIA_CONFIG.questions.length - 1) {
+        state.currentIndex += 1;
+        renderQuestion();
+      } else {
+        renderResultScreen();
+      }
+    });
+
+    document.getElementById("continue-meme-btn").addEventListener("click", () => {
+      advanceAfterPopup();
+    });
+
+    document.getElementById("together-photo-input").addEventListener("change", (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      state.togetherPhotoUrl = URL.createObjectURL(file);
+      const reader = new FileReader();
+      reader.onload = () => {
+        state.togetherPhotoData = typeof reader.result === "string" ? reader.result : "";
+        saveSubmissionToCloud(false);
+      };
+      reader.readAsDataURL(file);
+      document.getElementById("photo-requirement-msg").textContent = `Photo attach ho gayi: ${file.name} ✅`;
+      updatePolaroidPreview();
+      showToast("Saath wali photo Polaroid mein lag gayi 📸");
+    });
+
+    document.getElementById("submit-note-btn").addEventListener("click", async () => {
+      state.endingNote = document.getElementById("ending-note").value;
+      updatePolaroidPreview();
+      await saveSubmissionToCloud(true);
+      document.getElementById("note-feedback").textContent =
+        state.togetherPhotoUrl ? "Saved to Amna's feed! 💖" : "Note save ho gaya — saath wali photo bhi laga dein 📸";
+      burstConfetti(30);
+    });
+
+    document.getElementById("copy-polaroid-btn").addEventListener("click", () => {
+      const cardText = [
+        "Happy Birthday Amna! 🎂",
+        document.getElementById("polaroid-quote").textContent,
+        document.getElementById("polaroid-meta").textContent
+      ].join("\n");
+      copyTextFallback(cardText, document.getElementById("copy-status"));
+    });
+
+    document.getElementById("replay-btn").addEventListener("click", () => {
+      state.sessionId = crypto.randomUUID();
+      state.answers = {};
+      state.currentIndex = 0;
+      state.endingNote = "";
+      state.togetherPhotoUrl = "";
+      state.togetherPhotoData = "";
+      state.dodgeCount = 0;
+      document.getElementById("ending-note").value = "";
+      resultScreen.classList.add("hidden");
+      introScreen.classList.remove("hidden");
+    });
+
+    // Photo/Meme Customizer Modal
+    document.getElementById("open-media-btn").addEventListener("click", () => {
+      renderMediaEditor();
+      const m = document.getElementById("media-modal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    });
+    document.getElementById("close-media-btn").addEventListener("click", () => {
+      const m = document.getElementById("media-modal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    });
+
+    // Admin Dashboard Modal
+    document.getElementById("open-admin-btn").addEventListener("click", () => {
+      const m = document.getElementById("admin-modal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    });
+    document.getElementById("close-admin-btn").addEventListener("click", () => {
+      const m = document.getElementById("admin-modal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    });
+    document.getElementById("unlock-admin-btn").addEventListener("click", () => {
+      const code = document.getElementById("admin-passcode").value.trim();
+      if (code === ADMIN_PASSCODE) {
+        document.getElementById("admin-error").classList.add("hidden");
+        document.getElementById("admin-gate").classList.add("hidden");
+        document.getElementById("admin-feed").classList.remove("hidden");
+        renderAdminSubmissions();
+      } else {
+        document.getElementById("admin-error").classList.remove("hidden");
+      }
+    });
+
+    document.getElementById("copy-all-admin-btn").addEventListener("click", () => {
+      const summary = state.submissions
+        .map((s) => `${s.friendName} (${s.vibeScore}%): "${s.endingNote || "—"}"`)
+        .join("\n");
+      copyTextFallback(summary || "No submissions yet.", document.getElementById("submission-count"));
+    });
+
+    // Boot
+    createSparkles();
+    initFirebase();
+  </script>
+</body>
+</html>
